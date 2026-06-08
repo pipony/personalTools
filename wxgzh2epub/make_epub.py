@@ -151,7 +151,7 @@ def build_epub(articles: list, output_path: str):
         media_type="text/css",
         content="""
 body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-       line-height: 1.8; padding: 1em; color: #333; }
+       line-height: 1.8; padding: 0.5em 0.2em; color: #333; }
 h1 { font-size: 1.4em; border-bottom: 1px solid #ccc; padding-bottom: 0.3em; }
 h2 { font-size: 1.1em; color: #666; margin-top: 0.5em; }
 img { max-width: 100%; height: auto; margin: 0.5em 0; }
